@@ -20,3 +20,6 @@ Desktop.ini
 .DS_Store
 .idea/
 .vscode/
+
+# Local signing credentials
+release-signing.txt
