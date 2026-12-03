@@ -1,0 +1,12 @@
+package p024i1;
+
+/* JADX INFO: loaded from: classes.dex */
+public interface a {
+    void onAttachedToActivity(b bVar);
+
+    void onDetachedFromActivity();
+
+    void onDetachedFromActivityForConfigChanges();
+
+    void onReattachedToActivityForConfigChanges(b bVar);
+}

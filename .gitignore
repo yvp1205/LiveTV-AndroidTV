@@ -1,0 +1,12 @@
+# Original APK backup — kept locally, not pushed to GitHub
+*.apk
+
+# Decompiler tooling (local only)
+tools/
+
+# OS / editor junk
+Thumbs.db
+Desktop.ini
+.DS_Store
+.idea/
+.vscode/
