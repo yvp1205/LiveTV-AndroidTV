@@ -4,6 +4,16 @@
 # Decompiler tooling (local only)
 tools/
 
+# Build artifacts and signing keys
+/dist/
+/build/
+app-src/build/
+*.keystore
+*.jks
+app-unsigned.apk
+app-aligned.apk
+app-release.apk
+
 # OS / editor junk
 Thumbs.db
 Desktop.ini
