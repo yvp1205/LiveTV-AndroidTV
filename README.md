@@ -17,6 +17,9 @@ Decompiled source code and supporting files for the **LiveTV** Android TV app
 - **Package:** `com.nk.live_tv`
 - **Backup size:** ~48 MB
 - **Source device:** Hisense Android TV (connected via ADB over Wi-Fi)
+- **Framework:** Built with **Flutter** (Dart code compiled to native — see
+  `resources/assets/flutter_assets/`); decompiled output is Java/Kotlin as
+  recovered from the dex, with heavy obfuscation (`A`, `a0`, `p000a`, …)
 
 ## Decompilation
 
