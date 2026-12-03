@@ -13,6 +13,7 @@ app-src/build/
 app-unsigned.apk
 app-aligned.apk
 app-release.apk
+*.idsig
 
 # OS / editor junk
 Thumbs.db
